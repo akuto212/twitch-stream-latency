@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Twitch Stream Latency",
+  "version": "0.1.0",
+  "description": "Adds a Twitch chat-header widget that shows live stream latency and lets you jump back to the live edge.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.twitch.tv/*",
+        "https://twitch.tv/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["page.js"],
+      "matches": [
+        "https://www.twitch.tv/*",
+        "https://twitch.tv/*"
+      ]
+    }
+  ]
+}
